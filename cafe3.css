@@ -170,5 +170,9 @@ h1 span{
   .abi{flex-direction: column;
     padding: 10px 0;}
   .abi h3{margin: 5px 0;}
-
+  .coeur{
+  width: 100%;
+  max-width: 200px;
+  font-size: 17px;
+}
   }
