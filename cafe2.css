@@ -130,3 +130,70 @@ body {
     transform: translateY(0);
   }
 }
+@media (max-width: 1024px) {
+  .menu { padding: 0 20px; gap: 20px; }
+  .menu a { font-size: 16px; }
+  .img { width: 110px; }
+
+  .carte1 {
+    width: 45%;
+    margin: 1.5%;
+  }
+}
+
+
+@media (max-width: 768px) {
+
+ 
+  .menu {
+    height: auto;
+    margin: 0;
+    padding: 8px 12px 0;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 0;
+    box-sizing: border-box;
+    border-radius: 20px;
+  }
+  .img {
+    order: 1;
+    flex: 0 0 100%;
+    width: auto;
+    height: 50px;
+    margin: 0;
+    object-fit: contain;
+    object-position:  center;
+  }
+  .menu a {
+    order: 2;
+    flex: 1 1 25%;
+    text-align: center;
+    font-size: 13px;
+    padding: 12px 0;
+    border-top: 1px solid rgba(84, 53, 122, 0.15);
+  }
+  .menu a:hover { scale: 1; }
+
+  
+  .cafe2 {
+    background-size: cover;
+    background-position: center;
+    
+  }
+
+  .cartes {
+    padding-top: 130px;       
+    padding-bottom: 20px;
+  }
+  .carte1 {
+    width: 92%;
+    margin: 8px 0;
+  }
+  .ss img { max-width: 80px; }
+}
+
+@media (max-width: 480px) {
+  .menu a { font-size: 11px; }
+  .carte1 h2 { font-size: 22px; }
+  .bs h3, .bs p, .prix { font-size: 14px; }
+}
