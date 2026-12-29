@@ -113,3 +113,89 @@ button:active {
   text-align: center;
   padding: 5px;
 }
+@media screen  and(max-width:1024px){
+  .menu{
+    padding: 0 20px;
+    gap: 20px;
+  } 
+  .menu a{
+    font-size: 24px;
+  }
+  .img{
+    width: 120px;
+  }
+  .welecome{
+    font-size: 30px;
+  }
+  .bouchra1{
+    font-size: 40px;
+  }
+  .bouchra{
+    padding: 20px 30px;
+  }
+  .button{
+    width: 180px;
+    height: 60px;
+    font-size: 18px;
+  }
+
+ }
+ @media screen and (max-width:768px) {
+  .menu{
+    height: auto;
+    margin: 0;
+    padding: 8px 12px 0;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 0;
+    box-sizing: border-box;
+    border-radius: 20px;
+  }
+  .img{
+    order: 1;
+    object-fit: contain;
+    flex: 0 0 100%;
+    width: auto;
+    height: 50px;
+    margin: 0;
+  }
+  .menu a{
+    order:2 ;
+    flex: 1 1 25%;
+    text-align:  center;
+    font-size: 13px;
+    padding: 12px 0;
+    border-top: 1px solid gray;
+  }
+  .menu a:hover{
+    scale: 1;
+  }
+  .cafe{
+    box-sizing: border-box;
+    padding: 130px 15px 40px;
+    background-position: center;
+  }
+  .bouchra{
+    margin-top: 0;
+    padding: 20px;
+  }
+  .welecome{
+    font-size: 26px;
+  }
+  .bouchra1{
+    font-size: 28px
+  }
+  .button{
+    width: 170px;
+    height: 55px;
+    font-size: 17px;
+  }
+  .footer h3{
+    font-size: 14px;
+  }
+ }
+ @media screen and (max-width:480px) {
+  .menu a{
+    font-size: 9px;
+  }
+ }
