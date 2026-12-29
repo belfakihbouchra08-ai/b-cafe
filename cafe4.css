@@ -103,3 +103,59 @@ h1 span{
     transform: translateY(0);
   }
 }
+@media (max-width: 1024px) {
+  .menu { padding: 0 20px; gap: 20px; }
+  .menu a { font-size: 16px; }
+  .img { width: 110px; }
+  .h1{font-size: 36px;}
+
+}
+
+
+@media (max-width: 768px) {
+
+ 
+  .menu {
+    height: auto;
+    margin: 0;
+    padding: 8px 12px 0;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 0;
+    box-sizing: border-box;
+    border-radius: 20px;
+  }
+  .img {
+    order: 1;
+    flex: 0 0 100%;
+    width: auto;
+    height: 50px;
+    margin: 0;
+    object-fit: contain;
+  }
+  
+
+  .menu a {
+    order: 2;
+    flex: 1 1 25%;
+    text-align: center;
+    font-size: 13px;
+    padding: 12px 0;
+    border-top: 1px solid rgba(84, 53, 122, 0.15);
+  }
+  .menu a:hover { scale: 1;}
+  .carte{padding: 25px 20px;
+    margin-top: 120px;}
+  .h1{font-size: 32px;}
+}
+
+@media (max-width: 480px) {
+  .menu a { font-size: 11px; }
+  .cafe3{padding: 20px 5px;}
+  .carte{ padding: 20px 12px}
+  h1{font-size: 26px;}
+  .abi{flex-direction: column;
+    padding: 10px 0;}
+  .abi h3{margin: 5px 0;}
+
+  }
